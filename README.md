@@ -32,7 +32,7 @@ The dashboard helps transform raw employee data into meaningful insights through
 
 ## 🖥️ Dashboard Preview
 
-![HR Analytics Dashboard](Screenshots/dashboard-overview.png)
+![HR Analytics Dashboard](dashboard.jpeg)
 
 ## 🔍 Key Insights
 
@@ -47,10 +47,10 @@ The dashboard provides insights into:
 ```text
 HR-Analytics-Dashboard/
 │
-├── HR Analytics.pbix
+├── HR_Analysis_Dashboard.pbix
 │
 ├── Screenshots/
-│   └── dashboard-overview.png
+│   └── dashboard.jpeg
 │
 └── README.md
 ```
